@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- SEO: title & description -->
+  <title>Acme Sustainability — Practical Guides & Community Projects</title>
+  <meta name="description" content="Acme Sustainability publishes practical, community-driven guides and projects that help farmers, students, and local organisations adopt sustainable practices.">
+  <link rel="canonical" href="https://example.com/" />
+
+  <!-- Open Graph (social preview) -->
+  <meta property="og:site_name" content="Acme Sustainability">
+  <meta property="og:title" content="Acme Sustainability — Practical Guides & Community Projects">
+  <meta property="og:description" content="Practical, community-driven guides and projects that help farmers, students, and local organisations adopt sustainable practices.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://example.com/">
+  <meta property="og:image" content="https://example.com/og-image.jpg">
+
+  <!-- Twitter card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Acme Sustainability — Practical Guides & Community Projects">
+  <meta name="twitter:description" content="Practical, community-driven guides and projects that help farmers, students, and local organisations adopt sustainable practices.">
+  <meta name="twitter:image" content="https://example.com/og-image.jpg">
+
+  <!-- Structured data (JSON-LD) for better SEO / rich results -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Acme Sustainability",
+    "url": "https://example.com/",
+    "logo": "https://example.com/logo.png",
+    "sameAs": [
+      "https://twitter.com/yourhandle",
+      "https://www.facebook.com/yourpage"
+    ]
+  }
+  </script>
+
+  <!-- Fallback fonts and simple accessible styles -->
+  <style>
+    :root{--accent:#0066cc;--bg:#ffffff;--text:#111}
+    html,body{height:100%;margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial; color:var(--text);background:var(--bg);}
+    a{color:var(--accent)}
+    .container{max-width:980px;margin:0 auto;padding:1rem}
+
+    /* Visible focus for keyboard users */
+    :focus{outline:3px solid Highlight;outline-offset:3px}
+
+    header,main,footer,nav,section,article,aside{display:block}
+
+    /* Skip link - visible only on keyboard focus */
+    .skip-link{position:absolute;left:-999px;top:auto;width:1px;height:1px;overflow:hidden}
+    .skip-link:focus{position:static;width:auto;height:auto;margin:0.5rem;background:#000;color:#fff;padding:0.5rem 1rem;z-index:100}
+
+    .hero{padding:2rem 0;border-bottom:1px solid #eee}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:1.5rem}
+    @media (max-width:800px){.grid{grid-template-columns:1fr}}
+
+    /* Simple, high-contrast button */
+    .btn{display:inline-block;padding:0.5rem 0.9rem;border-radius:6px;background:var(--accent);color:#fff;text-decoration:none}
+
+    footer{font-size:0.9rem;color:#555;margin-top:2rem;padding-top:1rem;border-top:1px solid #eee}
+  </style>
+</head>
+<body>
+  <!-- Skip link for keyboard users -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="container" role="banner">
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:1rem;">
+      <div>
+        <a href="/" aria-label="Acme Sustainability home" style="display:inline-flex;align-items:center;gap:.5rem;text-decoration:none;color:inherit">
+          <img src="/logo.png" alt="Acme Sustainability logo" width="48" height="48">
+          <div>
+            <h1 style="margin:.25rem 0;font-size:1.125rem">Acme Sustainability</h1>
+            <p style="margin:0;font-size:.85rem;color:#666">Practical guides & community projects</p>
+          </div>
+        </a>
+      </div>
+
+      <nav role="navigation" aria-label="Primary navigation">
+        <ul style="list-style:none;display:flex;gap:1rem;margin:0;padding:0;align-items:center">
+          <li><a href="/" aria-current="page">Home</a></li>
+          <li><a href="/projects">Projects</a></li>
+          <li><a href="/guides">Guides</a></li>
+          <li><a href="/about">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container" role="main" aria-labelledby="page-heading">
+
+    <section class="hero" aria-labelledby="page-heading">
+      <h2 id="page-heading">Hands-on sustainability projects that scale</h2>
+      <p>We partner with local communities and institutions to build low-cost, high-impact solutions — then publish open guides so others can replicate them.</p>
+    </section>
+
+    <div class="grid">
+      <article aria-labelledby="article-1-heading">
+        <header>
+          <h3 id="article-1-heading">Feature: Solar IoT for smallholder farms</h3>
+          <p style="margin-top:.25rem;color:#666">April 10, 2025 — By <a href="/team/jane-doe">Jane Doe</a></p>
+        </header>
+        <p>This project demonstrates how to build a low-cost solar-powered IoT soil-moisture monitor that integrates with SMS alerts. It focuses on affordability, repairability, and local sourcing of parts.</p>
+
+        <section aria-labelledby="why-heading">
+          <h4 id="why-heading">Why this matters</h4>
+          <p>Smallholder farmers face uncertain weather; timely irrigation guidance can increase yields and reduce water waste.</p>
+        </section>
+
+        <section aria-labelledby="how-heading">
+          <h4 id="how-heading">How it works</h4>
+          <ol>
+            <li>Solar-charged battery + microcontroller</li>
+            <li>Low-cost moisture probes made from stainless steel</li>
+            <li>SMS gateway for alerts and simple dashboards</li>
+          </ol>
+        </section>
+
+        <footer>
+          <p>Read the <a href="/projects/solar-iot">full project guide</a> for schematics and supplier recommendations.</p>
+        </footer>
+      </article>
+
+      <aside role="complementary" aria-labelledby="aside-heading">
+        <h3 id="aside-heading">Quick links</h3>
+        <ul>
+          <li><a href="/guides/start-here">Start here: Field guide</a></li>
+          <li><a href="/events">Upcoming workshops</a></li>
+          <li><a href="/support">Support the project</a></li>
+        </ul>
+
+        <section aria-labelledby="newsletter-heading">
+          <h4 id="newsletter-heading">Newsletter</h4>
+          <form action="/subscribe" method="post" aria-describedby="newsletter-desc">
+            <p id="newsletter-desc">Get monthly updates. We never share your email.</p>
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" required placeholder="name@example.com">
+            <div style="margin-top:.5rem">
+              <button class="btn" type="submit">Subscribe</button>
+            </div>
+          </form>
+        </section>
+      </aside>
+    </div>
+
+    <section aria-labelledby="resources-heading">
+      <h3 id="resources-heading">Resources</h3>
+      <ul>
+        <li><a href="/downloads/guide.pdf">Download the full guide (PDF)</a> — <small>Accessible PDF with tagged headings</small></li>
+        <li><a href="/case-studies">Case studies</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="container" role="contentinfo">
+    <nav aria-label="Footer navigation">
+      <ul style="list-style:none;display:flex;gap:1rem;padding:0;margin:0">
+        <li><a href="/privacy">Privacy</a></li>
+        <li><a href="/terms">Terms</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <p>© <time datetime="2025">2025</time> Acme Sustainability. Built with accessibility in mind.</p>
+  </footer>
+
+  <!-- Helpful accessibility script: announce skip-to-main when focused (optional, progressive enhancement) -->
+  <script>
+    // Add a small enhancement to move focus to the main heading when using skip link
+    document.querySelector('.skip-link')?.addEventListener('click', function(e){
+      var main = document.getElementById('main-content');
+      if(main){
+        main.setAttribute('tabindex','-1');
+        main.focus();
+      }
+    });
+  </script>
+</body>
+</html>
